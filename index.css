@@ -1,0 +1,92 @@
+html, 
+body { 
+  height: 100%; 
+  width: 100%; 
+  margin: 0%; 
+  padding: 0%; 
+  color: white; 
+  background-color: black; 
+  font-family: "Arial", sans-serif;
+
+  font-style: oblique; 
+} 
+a { 
+  color: green; 
+  text-decoration: none; 
+} 
+a:hover { 
+  color: white; 
+} 
+ 
+.header { 
+  width: 100%; 
+  height: 20%; 
+  display: flex; 
+} 
+.anchor { 
+  height: 10%; 
+  width: 100%; 
+  display: flex; 
+  font-size: 1.4em; 
+  align-items: center; 
+  justify-content: space-around; 
+} 
+.footer { 
+  height: 70%; 
+  width: 100%; 
+  display: flex; 
+  overflow: hidden; 
+  /* background-color: pink; */ 
+} 
+.logo { 
+  height: 100%; 
+  width: 153px; 
+} 
+ 
+img { 
+  height: 100%; 
+  width: 100%; 
+} 
+.heading { 
+  height: 100%; 
+  width: 92%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+} 
+ 
+.st-logo { 
+ font-family: "Arial", sans-serif;
+  font-size: 65px; 
+  letter-spacing: 6px; 
+  color: transparent; 
+ 
+  -webkit-text-stroke: 2px #e50914; 
+ 
+  
+ 
+  text-align: center; 
+  margin-top: 4px; 
+  margin-bottom: 0px; 
+} 
+.red { 
+  color: white; 
+} 
+ 
+.left { 
+  height: 100%; 
+  width: 15%; 
+} 
+.right { 
+  height: 100%; 
+  width: 100%; 
+  /* background-color: red; */ 
+/* overflow: scroll; */ 
+/* border: solid white; */ 
+} 
+.content { 
+width: 100%; 
+height: 100%; 
+border: 3px solid black; 
+border-radius: 8px; 
+}
